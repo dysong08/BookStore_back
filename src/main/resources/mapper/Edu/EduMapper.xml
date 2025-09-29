@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="org.ecowelfare.ecowelfare.edu.mapper.EduMapper">
+
+    <select id="getEduListAll"  resultType="org.ecowelfare.ecowelfare.edu.dto.CoursesDto">
+        SELECT * 
+          FROM COURSES 
+    </select> 
+    
+    <select id="getEduOne"  resultType="org.ecowelfare.ecowelfare.edu.dto.CoursesDto">
+        SELECT * 
+          FROM COURSES
+         WHERE ID = #{id} 
+    </select> 
+
+</mapper>
